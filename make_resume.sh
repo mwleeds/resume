@@ -7,7 +7,7 @@ set -o pipefail
 
 rm -f *.pdf *.aux *.log
 
-pdflatex Matthew_Leeds_*_CV.tex
+pdflatex Phaedrus_Leeds_*_CV.tex
 
 IFS='
 '
